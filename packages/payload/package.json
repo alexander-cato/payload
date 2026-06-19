@@ -112,8 +112,8 @@
     "scmp": "2.1.0",
     "ts-essentials": "10.0.3",
     "tsx": "4.19.2",
-    "uuid": "10.0.0",
-    "ws": "^8.16.0"
+    "uuid": "14.0.0",
+    "ws": "^8.21.0"
   },
   "devDependencies": {
     "@hyrious/esbuild-plugin-commonjs": "^0.2.4",
